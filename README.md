@@ -274,6 +274,8 @@ Hide/Show table of contents
 
 ## Docker
 
+> Extra practice: [Docker troubleshooting questions](https://github.com/mrZedov/mentaro-interview-questions/blob/main/docker/README.md) — published ports, container networking, image layers, and graceful shutdown.
+
 6. ### What is Docker?
 
    Docker is a platform for developing, shipping, and running applications in containers. Containers allow developers to package up an application with all the parts it needs, such as libraries and other dependencies, and ship it all out as one package.
@@ -306,6 +308,8 @@ Hide/Show table of contents
    **[⬆ Back to Top](#table-of-contents)**
 
 ## Kubernetes
+
+> Extra practice: [Kubernetes troubleshooting questions](https://github.com/mrZedov/mentaro-interview-questions/blob/main/kubernetes/README.md) — Pending Pods, CrashLoopBackOff, missing endpoints, and rolling updates.
 
 11. ### What is Kubernetes?
 
@@ -676,6 +680,8 @@ Hide/Show table of contents
     **[⬆ Back to Top](#table-of-contents)**
 
 ## Linux Administration
+
+> Extra practice: [Linux troubleshooting questions](https://github.com/mrZedov/mentaro-interview-questions/blob/main/linux/README.md) — open file descriptors, disk usage, load average, and I/O contention.
 
 41. ### What are the basic Linux commands every DevOps engineer should know?
 
